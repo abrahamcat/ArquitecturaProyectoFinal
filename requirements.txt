@@ -1,0 +1,26 @@
+# Dependencias del Sistema de Gestión de Venta de Pasajes
+# Empresa Copacabana
+
+# Framework GUI
+PyQt6==6.6.1
+
+# Base de datos PostgreSQL
+psycopg2-binary==2.9.9
+
+# Variables de entorno
+python-dotenv==1.0.0
+
+# Generación de PDF
+reportlab==4.0.9
+
+# Manejo de Excel
+openpyxl==3.1.2
+
+# Generación de códigos QR
+qrcode[pil]==7.4.2
+
+# Hash de contraseñas
+bcrypt==4.1.2
+
+# Validaciones
+Pillow==10.2.0
